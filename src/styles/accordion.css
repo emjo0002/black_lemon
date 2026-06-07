@@ -1,0 +1,70 @@
+.accordion-section {
+    width: 46%;
+    margin-left: 7%;
+    margin-top: 32px;
+}
+
+.accordion-item {
+    border-bottom: 1px solid var(--black);
+
+    &:last-child {
+        border-bottom: none;
+    }
+}
+
+
+.accordion-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    font-size: 20px;
+    font-weight: 300;
+    color: var(--text-color);
+    cursor: pointer;
+    list-style: none;
+}
+
+.accordion-header::-webkit-details-marker {
+    display: none;
+}
+
+.accordion-header::marker {
+    display: none;
+    content: "";
+}
+
+.accordion-header::after {
+    content: "+";
+    font-size: 27px;
+    font-weight: 300;
+}
+
+.accordion-item[open] .accordion-header::after {
+    content: "−";
+}
+
+.accordion-content {
+    padding-bottom: 22px;
+}
+
+.accordion-content p {
+    max-width: 720px;
+    line-height: 1.7;
+    letter-spacing: 0.8px;
+}
+
+@media (max-width: 900px) {
+    .accordion-section {
+        width: auto;
+        margin: 32px 24px;
+    }
+
+    .accordion-header {
+        padding: 20px 0;
+    }
+
+    .accordion-content p {
+        line-height: 1.6;
+    }
+}

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="./style.css">
+    <script type="module" src="./app.js"></script>
+
+    <title>Act Acre</title>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="header-left">
+            <button class="burger-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <button class="mobile-search">
+                <img src="../images/search.svg" alt="Search">
+            </button>
+        </div>
+
+        <a href="#" class="logo">
+            <img src="../images/logo.svg" alt="Act Acre logo">
+        </a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Shop</a></li>
+                <li><a href="#">Science</a></li>
+                <li><a href="#">Press</a></li>
+                <li><a href="#">Blogs</a></li>
+                <li><a href="#">Tutorial</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <button class="desktop-search">
+                <img src="../images/search.svg" alt="Search">
+            </button>
+
+            <button>
+                <img src="../images/account.svg" alt="Account">
+            </button>
+
+            <button>
+                <img src="../images/cart.svg" alt="Cart">
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="product-section">
+            <div class="product-image">
+                <img src="../images/product.jpg" alt="Restorative Hair Mask">
+            </div>
+
+            <div class="product-info">
+
+                <div class="breadcrumb">
+                    <p>ALL PRODUCTS / HAIR CARE / <span>RESTORATIVE HAIR MASK</span></p>
+                    <a href="#"><img src="../images/arrow.svg" alt="arrow"></a>
+                </div>
+
+                <div class="product-content">
+                    <h1>RESTORATIVE HAIR MASK</h1>
+                    <p class="subtitle">NUTRISHMENT IN A BOTTLE</p>
+
+                    <p class="description">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore
+                        et dolore magna aliqua. Tempor commodo ullamcorper a lacus vestibulum. Luctus accumsan tortor
+                        posuere ac
+                        ut.
+                    </p>
+
+                    <div class="benefits">
+                        <div class="benefit-item">
+                            <img src="../images/organic.svg" alt="">
+                            <p>100% ORGANIC</p>
+                        </div>
+
+                        <div class="benefit-item">
+                            <img src="../images/organic.svg" alt="">
+                            <p>100% ORGANIC</p>
+                        </div>
+
+                        <div class="benefit-item">
+                            <img src="../images/organic.svg" alt="">
+                            <p>100% ORGANIC</p>
+                        </div>
+
+                        <div class="benefit-item">
+                            <img src="../images/organic.svg" alt="">
+                            <p>100% ORGANIC</p>
+                        </div>
+                    </div>
+
+                    <div class="purchase-options">
+                        <label class="radio-option active">
+                            <input type="radio" name="purchase" checked>
+                            Buy Once | $38
+                        </label>
+
+                        <label class="radio-option disabled">
+                            <input type="radio" name="purchase">
+                            Subscribe (SAVE 20%) | <span>$30</span>
+                        </label>
+                    </div>
+
+                    <div class="cart-row">
+                        <div class="quantity">
+                            <button class="minus">-</button>
+                            <input type="number" id="quantity-number" name="quantity-number" value="1" min="1" />
+                            <button class="plus">+</button>
+                        </div>
+
+                        <button class="add-to-cart">ADD TO CART</button>
+                    </div>
+                </div>
+            </div>
+            <div class="cart-notification">
+
+                <img class="cart-notification-image" src="../images/product.jpg" alt="Restorative Hair Mask">
+
+                <div class="cart-notification-info">
+                    <p class="cart-notification-title">RESTORATIVE HAIR MASK</p>
+                    <p class="cart-notification-price">$38</p>
+
+                    <div class="cart-notification-details">
+                        <p>Purchase</p>
+                        <p>Buy Once</p>
+
+                        <p>Type</p>
+                        <p>Hair Care</p>
+
+                        <p>Quantity</p>
+                        <p class="cart-notification-quantity">1</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="accordion-section">
+            <details class="accordion-item" open>
+                <summary class="accordion-header">
+                    Ingredients
+                </summary>
+
+                <div class="accordion-content">
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+                        labore et dolore magna aliqua. Tempor commodo ullamcorper a lacus vestibulum. Luctus accumsan
+                        tortor posuere ac ut.
+                    </p>
+                </div>
+            </details>
+
+            <details class="accordion-item">
+                <summary class="accordion-header">
+                    Ingredients
+                </summary>
+
+                <div class="accordion-content">
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                </div>
+            </details>
+
+            <details class="accordion-item">
+                <summary class="accordion-header">
+                    Ingredients
+                </summary>
+
+                <div class="accordion-content">
+                    <p>
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+                    </p>
+                </div>
+            </details>
+        </section>
+
+        <section class="recommended-section">
+            <h2>YOU MAY ALSO LIKE</h2>
+
+            <div class="slider-wrapper">
+                <button class="slider-arrow left-arrow" aria-label="Previous product">
+                    <img src="../images/arrow-left.svg" alt="">
+                </button>
+
+                <div class="product-slider">
+                    <article class="recommended-card">
+                        <img src="../images/hand-pomade.jpg" alt="Hand Pomade">
+                        <h3>HAND POMADE / POMMADE MAINS</h3>
+                        <p>NOURISHMENT FOR YOUR HANDS</p>
+                        <span>159,00 KR</span>
+                    </article>
+
+                    <article class="recommended-card">
+                        <img src="../images/hand-pomade.jpg" alt="Hand Pomade">
+                        <h3>HAND POMADE / POMMADE MAINS</h3>
+                        <p>NOURISHMENT FOR YOUR HANDS</p>
+                        <span>159,00 KR</span>
+                    </article>
+
+                    <article class="recommended-card">
+                        <img src="../images/hand-pomade.jpg" alt="Hand Pomade">
+                        <h3>HAND POMADE / POMMADE MAINS</h3>
+                        <p>NOURISHMENT FOR YOUR HANDS</p>
+                        <span>159,00 KR</span>
+                    </article>
+
+                    <article class="recommended-card">
+                        <img src="../images/hand-pomade.jpg" alt="Hand Pomade">
+                        <h3>HAND POMADE / POMMADE MAINS</h3>
+                        <p>NOURISHMENT FOR YOUR HANDS</p>
+                        <span>159,00 KR</span>
+                    </article>
+                </div>
+
+                <button class="slider-arrow right-arrow" aria-label="Next product">
+                    <img src="../images/arrow-right.svg" alt="">
+                </button>
+            </div>
+        </section>
+
+        <section class="empty-block"></section>
+    </main>
+</body>
+
+</html>
